@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+    body {
+        background: linear-gradient(to right, #0077b6, #00b4d8);
+        font-family: Arial, sans-serif;
+        color: white;
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .form-container {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 40px 60px;
+        border-radius: 20px;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        text-align: center;
+        width: 350px;
+    }
+
+    h2 {
+        margin-bottom: 25px;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+    }
+
+    label {
+        display: block;
+        text-align: left;
+        margin: 10px 0 5px 0;
+        font-weight: bold;
+    }
+
+    input[type="text"] {
+        width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 8px;
+        outline: none;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+
+    input[type="text"]:focus {
+        box-shadow: 0 0 8px #0077b6;
+    }
+
+    input[type="submit"] {
+        margin-top: 20px;
+        background-color: white;
+        color: #0077b6;
+        font-weight: bold;
+        border: none;
+        padding: 12px 20px;
+        width: 100%;
+        border-radius: 25px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s ease;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    input[type="submit"]:hover {
+        background-color: #0077b6;
+        color: white;
+        transform: scale(1.05);
+        box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+    }
+</style>
+</head>
+<body>
+<div class="form-container">
+	<form action="Update" method="post">
+	<label>User Name</label>
+	<input type="text" name="uname"><br><br>
+	<label>Balance</label>
+	<input type="text" name="bal"><br><br>
+	<input type="submit" value="Update"><br><br>
+	</form>
+	</div>
+</body>
+</html>

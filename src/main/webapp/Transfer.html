@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Transfer Amount</title>
+<style>
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #0096c7, #00b4d8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  form {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.3);
+  }
+  h2 {
+    text-align: center;
+    color: #0077b6;
+    margin-bottom: 20px;
+  }
+  label {
+    font-weight: bold;
+  }
+  input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  input[type="submit"] {
+    background: #0077b6;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  input[type="submit"]:hover {
+    background: #023e8a;
+  }
+</style>
+</head>
+<body>
+<form action="Transaction" method="post">
+  <h2>Transfer Amount</h2>
+  <label>From Account Number:</label>
+  <input type="number" name="fromAcc" required>
+
+  <label>To Account Number:</label>
+  <input type="number" name="toAcc" required>
+
+  <label>Amount:</label>
+  <input type="number" name="amount" required>
+
+  <input type="submit" value="Transfer">
+</form>
+</body>
+</html>
